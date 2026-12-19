@@ -8,7 +8,7 @@ Building scalable web products with modern full-stack engineering and AI-assiste
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-Computer Science student · 2+ years of hands-on experience
+Computer Science student · 4+ years of hands-on experience
 
 I build scalable, maintainable web applications and integrate large language models into real products. My experience spans the stack, from database design and API development to polished user interfaces.
 
